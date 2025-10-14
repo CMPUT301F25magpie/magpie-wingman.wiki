@@ -17,3 +17,8 @@ Stuart
 1. Met team, Lab 5 implementation, left early
 2. Project part 2
 3. None
+
+Jerry
+1. Met team, Lab 5 implementation, introduced to TA and project breakdown
+2. Project Part 2
+3. None
