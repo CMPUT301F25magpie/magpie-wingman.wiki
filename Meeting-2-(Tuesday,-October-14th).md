@@ -7,3 +7,8 @@ Stuart
 1. Discussed roles with team, polled user story estimates from members
 2. Summarize and discuss estimates, create product backlog
 3. None
+
+Tree
+1. Discussed roles with team and started planning out CRC cards
+2. Work on CRC cards
+3. None
