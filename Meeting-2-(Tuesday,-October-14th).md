@@ -17,3 +17,8 @@ Jerry
 1. Discussed roles with team distributed work load
 2. Work on CRC and UI Mockup
 3. None
+
+Isabella
+1. Reach out to team about the meeting
+2. Work on CRC cards
+3. None
