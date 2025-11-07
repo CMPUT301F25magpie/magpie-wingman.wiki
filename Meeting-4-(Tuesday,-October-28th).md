@@ -12,3 +12,8 @@ Tree
 1. Start planning project part 3
 2. Divide user story tasks and begin working on those that have been assigned to me
 3. None
+
+Isabella
+1. Start planning project part 3
+2. Divide user story tasks and begin working on those that have been assigned to me
+3. None
