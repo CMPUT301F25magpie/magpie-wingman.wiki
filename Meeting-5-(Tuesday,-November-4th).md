@@ -3,12 +3,10 @@ Mason
 2. Work on front-end
 3. None
 
-
-
-
-
-
-
+Tree
+1. Absent due to fever - Progressing through User Stories over the last week
+2. Continue finishing User Stories, XML, Unit Testing.
+3. Base Classes implementation and testing
 
 Jerry
 1. Progressing through User Stories
