@@ -22,3 +22,8 @@ Jerry
 1. Absent - Sick
 2. Caught up with group on division of User Stories
 3. None
+
+Sukhman
+1. Started planning for project part 3
+2. Have a plan for the division of User stories
+3. None
