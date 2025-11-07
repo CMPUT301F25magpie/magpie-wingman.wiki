@@ -22,3 +22,8 @@ Jerry
 1. Completed Project Part 2 - CRC Cards, UI Mockup
 2. Planning project part 3
 3. None
+
+Sukhman
+1. Discussed the completion of project part 2
+2. Plan for project part 3
+3. None
