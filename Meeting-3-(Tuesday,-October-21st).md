@@ -17,3 +17,8 @@ Tree
 1. Completed project part 2 - CRC Cards
 2. Start planning project part 3
 3. None
+
+Jerry
+1. Completed Project Part 2 - CRC Cards, UI Mockup
+2. Planning project part 3
+3. None
