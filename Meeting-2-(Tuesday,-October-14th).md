@@ -22,3 +22,8 @@ Isabella
 1. Reach out to team about the meeting
 2. Work on CRC cards
 3. None
+
+Sukhman
+1. Discussed about roles for each memeber
+2. Worked on CRC cards
+3. None
