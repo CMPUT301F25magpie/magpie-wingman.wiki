@@ -17,3 +17,8 @@ Sukhamn
 1. Discussing user stories
 2. Try finishing the user stories and the rest
 3. None
+
+Stuart 
+1. Discussing user stories and merge
+2. Making lists from db
+3. N/A
