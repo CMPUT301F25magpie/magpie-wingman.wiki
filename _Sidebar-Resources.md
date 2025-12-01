@@ -5,4 +5,4 @@
 * [Storyboard Sequences - Updated](https://github.com/CMPUT301F25magpie/magpie-wingman/blob/main/Project_Documents/Storyboard_Sequences_Post_Feedback_Magpie.pdf)
 * [UI Mockup](https://github.com/CMPUT301F25magpie/magpie-wingman/blob/main/Project_Documents/UI_Mockup_Magpie.pdf)
 * [UI Mockup - Updated](https://github.com/CMPUT301F25magpie/magpie-wingman/blob/main/Project_Documents/UI_Mockup_Post_Feedback_Magpie.pdf)
-* [UML Diagram](https://github.com/CMPUT301F25magpie/magpie-wingman/blob/development/Project_Documents/UML_Magpie.pdf)
+* [UML Diagram](https://github.com/CMPUT301F25magpie/magpie-wingman/blob/main/Project_Documents/UML_Magpie.pdf)
